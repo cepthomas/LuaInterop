@@ -8,7 +8,7 @@ cls
 
 rem set "ODIR=%cd%"
 
-call "C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\Tools\VsDevCmd.bat"
+call "C:\Program Files\Microsoft Visual Studio\18\Community\Common7\Tools\VsDevCmd.bat"
 
 pushd Test\C
 msbuild C.sln /p:Configuration=Debug /t:Restore -v:n
